@@ -1,0 +1,7 @@
+---
+// pages/index.astro
+import HeroPortal from '../components/HeroPortal.vue'
+import { pinia } from '../plugins/pinia'
+---
+
+<HeroPortal client:load :pinia="pinia" />
